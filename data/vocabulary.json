@@ -1,0 +1,182 @@
+[
+  {
+    "id": "v001",
+    "word": "allocate",
+    "meaning": "割り当てる、配分する",
+    "example": "The company will allocate more resources to the marketing department.",
+    "exampleJa": "その会社はマーケティング部門により多くのリソースを割り当てる予定だ。",
+    "partOfSpeech": "動詞",
+    "level": "中級"
+  },
+  {
+    "id": "v002",
+    "word": "comply",
+    "meaning": "従う、応じる",
+    "example": "All employees must comply with the new safety regulations.",
+    "exampleJa": "全従業員は新しい安全規則に従わなければならない。",
+    "partOfSpeech": "動詞",
+    "level": "中級"
+  },
+  {
+    "id": "v003",
+    "word": "expedite",
+    "meaning": "迅速に処理する、促進する",
+    "example": "We need to expedite the shipment to meet the deadline.",
+    "exampleJa": "締め切りに間に合わせるために発送を迅速に処理する必要がある。",
+    "partOfSpeech": "動詞",
+    "level": "上級"
+  },
+  {
+    "id": "v004",
+    "word": "feasible",
+    "meaning": "実行可能な、実現可能な",
+    "example": "The proposal seems feasible within our budget constraints.",
+    "exampleJa": "その提案は予算の制約内で実行可能に思える。",
+    "partOfSpeech": "形容詞",
+    "level": "上級"
+  },
+  {
+    "id": "v005",
+    "word": "implement",
+    "meaning": "実施する、実行する",
+    "example": "The new policy will be implemented next quarter.",
+    "exampleJa": "新しい方針は来四半期に実施される予定だ。",
+    "partOfSpeech": "動詞",
+    "level": "初級"
+  },
+  {
+    "id": "v006",
+    "word": "negotiate",
+    "meaning": "交渉する",
+    "example": "The manager will negotiate the contract terms with the supplier.",
+    "exampleJa": "マネージャーはサプライヤーと契約条件を交渉する。",
+    "partOfSpeech": "動詞",
+    "level": "初級"
+  },
+  {
+    "id": "v007",
+    "word": "obsolete",
+    "meaning": "時代遅れの、廃れた",
+    "example": "This technology has become obsolete over the past decade.",
+    "exampleJa": "この技術は過去10年で時代遅れになった。",
+    "partOfSpeech": "形容詞",
+    "level": "中級"
+  },
+  {
+    "id": "v008",
+    "word": "proficient",
+    "meaning": "熟練した、堪能な",
+    "example": "She is proficient in three languages.",
+    "exampleJa": "彼女は3つの言語に堪能だ。",
+    "partOfSpeech": "形容詞",
+    "level": "中級"
+  },
+  {
+    "id": "v009",
+    "word": "reimburse",
+    "meaning": "払い戻す、弁済する",
+    "example": "The company will reimburse travel expenses within 30 days.",
+    "exampleJa": "会社は30日以内に交通費を払い戻す。",
+    "partOfSpeech": "動詞",
+    "level": "上級"
+  },
+  {
+    "id": "v010",
+    "word": "substantial",
+    "meaning": "かなりの、実質的な",
+    "example": "There has been a substantial increase in sales this year.",
+    "exampleJa": "今年は売上がかなり増加した。",
+    "partOfSpeech": "形容詞",
+    "level": "中級"
+  },
+  {
+    "id": "v011",
+    "word": "tentative",
+    "meaning": "暫定的な、仮の",
+    "example": "The meeting has been scheduled on a tentative basis.",
+    "exampleJa": "会議は暫定的に予定されている。",
+    "partOfSpeech": "形容詞",
+    "level": "上級"
+  },
+  {
+    "id": "v012",
+    "word": "versatile",
+    "meaning": "多才な、多用途の",
+    "example": "He is a versatile employee who can handle many different tasks.",
+    "exampleJa": "彼は多くの異なるタスクを処理できる多才な従業員だ。",
+    "partOfSpeech": "形容詞",
+    "level": "上級"
+  },
+  {
+    "id": "v013",
+    "word": "invoice",
+    "meaning": "請求書、インボイス",
+    "example": "Please send the invoice to our accounting department.",
+    "exampleJa": "請求書を経理部門に送ってください。",
+    "partOfSpeech": "名詞",
+    "level": "初級"
+  },
+  {
+    "id": "v014",
+    "word": "merger",
+    "meaning": "合併、吸収合併",
+    "example": "The merger between the two companies was announced yesterday.",
+    "exampleJa": "2社間の合併が昨日発表された。",
+    "partOfSpeech": "名詞",
+    "level": "中級"
+  },
+  {
+    "id": "v015",
+    "word": "quarterly",
+    "meaning": "四半期ごとの、年4回の",
+    "example": "Quarterly reports must be submitted by the end of each quarter.",
+    "exampleJa": "四半期報告書は各四半期末までに提出しなければならない。",
+    "partOfSpeech": "形容詞/副詞",
+    "level": "初級"
+  },
+  {
+    "id": "v016",
+    "word": "conducive",
+    "meaning": "〜に役立つ、促進する",
+    "example": "A quiet environment is conducive to concentration.",
+    "exampleJa": "静かな環境は集中力を高めるのに役立つ。",
+    "partOfSpeech": "形容詞",
+    "level": "上級"
+  },
+  {
+    "id": "v017",
+    "word": "delegate",
+    "meaning": "委任する、代表者",
+    "example": "The director decided to delegate the task to a junior manager.",
+    "exampleJa": "部長はそのタスクを若手マネージャーに委任することにした。",
+    "partOfSpeech": "動詞/名詞",
+    "level": "中級"
+  },
+  {
+    "id": "v018",
+    "word": "fiscal",
+    "meaning": "財政の、会計の",
+    "example": "The company's fiscal year ends in March.",
+    "exampleJa": "その会社の会計年度は3月に終わる。",
+    "partOfSpeech": "形容詞",
+    "level": "中級"
+  },
+  {
+    "id": "v019",
+    "word": "lucrative",
+    "meaning": "利益の多い、儲かる",
+    "example": "Starting a food delivery business proved to be quite lucrative.",
+    "exampleJa": "フードデリバリービジネスを始めることはかなり儲かることが証明された。",
+    "partOfSpeech": "形容詞",
+    "level": "上級"
+  },
+  {
+    "id": "v020",
+    "word": "mandatory",
+    "meaning": "義務的な、強制的な",
+    "example": "Attendance at the safety training is mandatory for all new staff.",
+    "exampleJa": "安全研修への出席は全新入社員に義務付けられている。",
+    "partOfSpeech": "形容詞",
+    "level": "中級"
+  }
+]

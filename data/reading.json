@@ -1,0 +1,134 @@
+[
+  {
+    "id": "r001",
+    "title": "Internal Memo",
+    "type": "memo",
+    "passage": "To: All Staff\nFrom: Human Resources Department\nDate: June 2\nSubject: Updated Remote Work Policy\n\nEffective July 1, all employees will be eligible to work remotely up to three days per week. This change comes in response to feedback gathered in last month's employee satisfaction survey.\n\nTo participate in the remote work program, employees must:\n1. Submit a Remote Work Agreement form to HR by June 20.\n2. Ensure their home office meets the technical requirements outlined in the IT guidelines.\n3. Maintain regular communication with their team and manager.\n\nEmployees who fail to submit the form by the deadline will not be eligible for the program until the next enrollment period in January.\n\nFor questions, please contact HR at hr@company.com.",
+    "questions": [
+      {
+        "id": "r001q1",
+        "question": "What is the main purpose of this memo?",
+        "options": [
+          "To announce the results of an employee survey",
+          "To inform staff about a new remote work policy",
+          "To remind employees about IT requirements",
+          "To introduce a new HR manager"
+        ],
+        "answer": 1,
+        "explanation": "メモの件名（Subject）に「Updated Remote Work Policy」とあり、本文もリモートワークポリシーの変更内容を説明している。"
+      },
+      {
+        "id": "r001q2",
+        "question": "By what date must employees submit the required form?",
+        "options": [
+          "June 2",
+          "June 20",
+          "July 1",
+          "January 1"
+        ],
+        "answer": 1,
+        "explanation": "本文に「Submit a Remote Work Agreement form to HR by June 20」と明記されている。"
+      },
+      {
+        "id": "r001q3",
+        "question": "What will happen to employees who miss the submission deadline?",
+        "options": [
+          "They will be required to work overtime",
+          "They will be ineligible until January",
+          "They will receive a warning from HR",
+          "They must attend a special training session"
+        ],
+        "answer": 1,
+        "explanation": "「will not be eligible for the program until the next enrollment period in January」と書かれており、次の登録期間（1月）まで参加できない。"
+      }
+    ]
+  },
+  {
+    "id": "r002",
+    "title": "Advertisement",
+    "type": "advertisement",
+    "passage": "GRAND OPENING SALE\nTechZone Electronics\n\nJoin us for our grand opening celebration on Saturday, June 14!\n\nSpecial offers available this weekend only:\n• 20% off all laptops and tablets\n• Free screen protector with any smartphone purchase\n• Extended warranty packages starting at just $29\n\nStore hours during the sale:\nSaturday: 9:00 A.M. – 9:00 P.M.\nSunday: 10:00 A.M. – 6:00 P.M.\n\nLocation: 230 Harbor Boulevard, Suite 5\n\nPresent this advertisement at checkout to receive an additional 5% discount on your total purchase. Offer valid on in-store purchases only. Cannot be combined with other coupons or promotions.",
+    "questions": [
+      {
+        "id": "r002q1",
+        "question": "What is being advertised?",
+        "options": [
+          "A new product launch",
+          "A store opening event",
+          "An annual clearance sale",
+          "An online shopping promotion"
+        ],
+        "answer": 1,
+        "explanation": "「GRAND OPENING SALE」というタイトルと「grand opening celebration」という表現から、店舗開業セールの広告とわかる。"
+      },
+      {
+        "id": "r002q2",
+        "question": "What free item is available with a smartphone purchase?",
+        "options": [
+          "An extended warranty",
+          "A phone case",
+          "A screen protector",
+          "A charging cable"
+        ],
+        "answer": 2,
+        "explanation": "「Free screen protector with any smartphone purchase」と明記されている。"
+      },
+      {
+        "id": "r002q3",
+        "question": "How can customers get an additional 5% discount?",
+        "options": [
+          "By shopping online",
+          "By presenting the advertisement",
+          "By purchasing a warranty package",
+          "By visiting on Sunday"
+        ],
+        "answer": 1,
+        "explanation": "「Present this advertisement at checkout to receive an additional 5% discount」と書かれている。"
+      }
+    ]
+  },
+  {
+    "id": "r003",
+    "title": "Email Correspondence",
+    "type": "email",
+    "passage": "From: Patricia Wells <p.wells@greenfield.com>\nTo: David Nguyen <d.nguyen@greenfield.com>\nSubject: Re: Client Presentation – Thursday\n\nHi David,\n\nThank you for sending the draft slides. I've reviewed them and have a few suggestions.\n\nFirst, the financial projections on slide 8 appear to use last quarter's figures. Please update them with the most recent data from the finance team before Thursday.\n\nSecond, I noticed that the client's logo is missing from the cover slide. Could you add it along with their tagline?\n\nFinally, I think we should add a summary slide at the end to reinforce the key takeaways. I'll send you a draft for that section by end of day tomorrow.\n\nAside from these points, the presentation looks great. Let me know if you have any questions.\n\nBest regards,\nPatricia",
+    "questions": [
+      {
+        "id": "r003q1",
+        "question": "Why did Patricia write this email?",
+        "options": [
+          "To request a copy of the presentation",
+          "To provide feedback on a draft",
+          "To reschedule the Thursday meeting",
+          "To introduce herself to a new client"
+        ],
+        "answer": 1,
+        "explanation": "Patricia はスライドのドラフトをレビューし、いくつかの提案を伝えている。メールの目的はフィードバックの提供。"
+      },
+      {
+        "id": "r003q2",
+        "question": "What problem does Patricia mention about slide 8?",
+        "options": [
+          "The font is too small to read",
+          "The data is outdated",
+          "The chart is missing a title",
+          "The figures are incorrect"
+        ],
+        "answer": 1,
+        "explanation": "「the financial projections on slide 8 appear to use last quarter's figures」とあり、古い（前四半期の）データが使われているという問題を指摘している。"
+      },
+      {
+        "id": "r003q3",
+        "question": "What does Patricia offer to send to David?",
+        "options": [
+          "Updated financial data",
+          "The client's logo",
+          "A draft of the summary slide",
+          "A revised version of all slides"
+        ],
+        "answer": 2,
+        "explanation": "「I'll send you a draft for that section by end of day tomorrow」とあり、サマリースライドのドラフトを送ると申し出ている。"
+      }
+    ]
+  }
+]
